@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>By | Work</title>
+
+  <!-- ربط CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav>
+  <h1>By</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===== Work Section ===== -->
+<section class="grid">
+
+  <!-- Image Project -->
+  <img src="assets/images/work1.jpg" alt="Project 1">
+
+  <img src="assets/images/work2.jpg" alt="Project 2">
+
+  <!-- Motion Video -->
+  <video src="assets/videos/motion1.mp4" controls></video>
+
+</section>
+
+</body>
+</html>
